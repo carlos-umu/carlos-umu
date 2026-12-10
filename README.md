@@ -2,7 +2,7 @@
 
 **Junior Software Engineer** · Computer Engineering student at the **University of Murcia** (graduating 2027) · Murcia, Spain
 
-I build full stack apps with **.NET** and **Java**, and I like using **AI and automation** to solve real, everyday problems. I'm currently looking for my **first junior role or internship**.
+I build full stack apps with **.NET** and **Java**, and I like using **AI and automation** to solve real, everyday problems. I'm currently looking for my **first junior role or internship**. 🌐 **[carlos-umu.github.io](https://carlos-umu.github.io)**
 
 - 💼 Full Stack internship at **Orenes Core** (Grupo Orenes): .NET 8, C#, Angular, Entity Framework, SQL
 - 🎓 Final degree project: an **agent-based simulator of hospital-acquired infections** in Python with Mesa (in progress)
@@ -39,6 +39,7 @@ I build full stack apps with **.NET** and **Java**, and I like using **AI and au
 
 ### 📫 Contact
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-carlos--umu.github.io-3ddbc4?style=flat-square&logo=githubpages&logoColor=white)](https://carlos-umu.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-carlos--perezperez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-perezperez/)
 
 > 🇪🇸 Estudiante de Ingeniería Informática en la Universidad de Murcia, buscando mi primer empleo como desarrollador junior (.NET, Java, IA y automatización).
